@@ -27,7 +27,7 @@ require (
 	gitlab.com/c0b/go-ordered-json v0.0.0-20201030195603-febf46534d5a
 	go.uber.org/mock v0.6.0
 	golang.org/x/term v0.49.0
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	google.golang.org/api v0.317.0
 	google.golang.org/grpc v1.85.1
 	gopkg.in/yaml.v3 v3.0.1
