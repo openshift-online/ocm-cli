@@ -234,8 +234,8 @@ github.com/nwidger/jsoncolor v0.3.2 h1:rVJJlwAWDJShnbTYOQ5RM7yTA20INyKXlJ/fg4JMh
 github.com/nwidger/jsoncolor v0.3.2/go.mod h1:Cs34umxLbJvgBMnVNVqhji9BhoT/N/KinHqZptQ7cf4=
 github.com/onsi/ginkgo/v2 v2.38.0 h1:kKIXBVu8Leer+emS1ibLtG1oF3Pk4fRRwOpcoBy1vPc=
 github.com/onsi/ginkgo/v2 v2.38.0/go.mod h1:g2QOFkfSCmiM4V6Vid5+ncrIvGhyeiyFwAM7bCwzAJg=
-github.com/onsi/gomega v1.45.0 h1:xpeWdsohlUzRxFUutPre5uxBMq/Nf/P4WjkD652KCsc=
-github.com/onsi/gomega v1.45.0/go.mod h1:vBqSWf+GIMFRzr/kB1YAXm/6xEIPEBSUaxo2FuZUFRo=
+github.com/onsi/gomega v1.46.0 h1:THQwhe8LC6x+lXVH2YVke5asCzNQstAtRQ4YDyWmRks=
+github.com/onsi/gomega v1.46.0/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
 github.com/openshift-online/ocm-api-model/clientapi v0.0.468 h1:CDcmsjb0xntIpW+B568KJ4yPX5fI3UJlzNIfJjVQjAM=
 github.com/openshift-online/ocm-api-model/clientapi v0.0.468/go.mod h1:fZwy5HY2URG9nrExvQeXrDU/08TGqZ16f8oymVEN5lo=
 github.com/openshift-online/ocm-api-model/model v0.0.468 h1:/wiGBqvJS5fLUV+dZxhNlYdJ8XsiZMVW6za4mUSNb4k=
