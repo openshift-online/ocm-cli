@@ -1,6 +1,6 @@
 module github.com/openshift-online/ocm-cli
 
-go 1.26.10
+go 1.27.0
 
 require (
 	cloud.google.com/go/iam v1.16.0
@@ -31,7 +31,7 @@ require (
 	google.golang.org/api v0.319.0
 	google.golang.org/grpc v1.86.0
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/apimachinery v0.37.4
+	k8s.io/apimachinery v0.38.0
 )
 
 require (
